@@ -1,2 +1,6 @@
 # qwerty-demo
-This is my firat Repository
+
+This is my first Repository
+<br>
+Author - Shuranga (CIT)
+
